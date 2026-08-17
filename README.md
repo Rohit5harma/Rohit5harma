@@ -62,10 +62,6 @@ I build practical projects, solve DSA problems, and keep improving my developmen
 
 ## 🔥 Featured Projects
 
-### 🤖 AI Job Match Analyzer
-An AI-based project that analyzes job descriptions and compares them with a resume to help identify relevant opportunities.
-
-**Focus:** Resume Analysis • Job Matching • AI • Full Stack
 
 ### 📄 AI Resume
 A modern resume-focused web application built with React and Tailwind CSS.
